@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: ota-mqtt
+
+server:
+  port: 8080
+
+mqtt:
+  broker:
+    url: tcp://test.mosquitto.org:1883
+  topic: mqttSpringClientPoc/topic
+  clientId: mqttSpringClient
+  qos: 2
+
+logging:
+  level:
+    root: DEBUG
+
